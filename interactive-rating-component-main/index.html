@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Interactive rating component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+  <link rel="stylesheet" href="rating.css">
+</head>
+<body>
+
+  <!-- Rating state start -->
+<main class="mainContainer">
+  <div class="imageContainer"><image src="/images/icon-star.svg" alt="star-icon" id="star-icon"></image></div>
+  <h3> How did we do?</h3>
+
+ <p>Please let us know how we did with your support request. All feedback is appreciated 
+  to help us improve our offering! </p>
+<div class="buttonContainer">
+<button class="rating" data-action="1">1</button>
+<button  class="rating" data-action="2">2</button>
+<button class="rating"  data-action="3">3</button>
+<button  class="rating" data-action="4">4</button>
+<button  class="rating" data-action="5">5</button>
+</div>
+<button class="submit" type="submit"> Submit </button>
+</main>
+
+  <!-- Rating state end -->
+
+  <!-- Thank you state start -->
+<section class="submitMessage hidden">
+  <image src="/images/illustration-thank-you.svg" alt="thanks-illustration" id="thanks-image"></image>
+<div class="rating-info"><p>You selected <span id="selectedRating"></span> out of 5</p></div>
+<div class="thanks-message">
+<h3>Thank you!</h3>
+<p>We appreciate you taking the time to give a rating. If you ever need more support, 
+  don't hesitate to get in touch!</p></div>
+</section>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+     Coded by <a href="#">Mustapha Wasiu</a>.
+  </div>
+  <script src="rating.js"></script>
+</body>
+</html>
